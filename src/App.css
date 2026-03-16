@@ -1,0 +1,21 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 576px) {
+  .form-container input,
+  .form-container .MuiTextField-root,
+  .form-container .MuiAutocomplete-root {
+    width: 100% !important;
+  }
+}
